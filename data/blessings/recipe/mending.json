@@ -4,13 +4,12 @@
 	"pattern": [
 		"ESE",
 		"EBE",
-		"EDE"
+		"EEE"
 	],
 	"key": {
 		"S": "minecraft:nether_star",
 		"B": "minecraft:enchanted_book",
-		"E": "minecraft:diamond",
-		"D": "minecraft:diamond_block"
+		"E": "minecraft:diamond"
 	},
 	"result": {
 		"components": {

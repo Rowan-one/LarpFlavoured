@@ -78,7 +78,7 @@
 			},
 			"minecraft:repairable": {
 				"items": [
-					"minecraft:diamond_block",
+					"minecraft:diamond",
 					"minecraft:gold_block",
 					"minecraft:netherite_scrap"
 				]
